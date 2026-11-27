@@ -25,6 +25,16 @@ function Education() {
                     <i className="fas fa-star text-brand-yellow text-sm"></i> GPA: {edu.gpa}
                   </p>
                 )}
+                {edu.highlights && edu.highlights.length > 0 && (
+                  <ul className="mt-4 space-y-1.5 text-xs text-gray-300/90 text-left w-full border-t border-white/10 pt-3">
+                    {edu.highlights.map((h, i) => (
+                      <li key={i} className="flex items-start gap-2">
+                        <span className="text-brand-cyan mt-0.5">•</span>
+                        <span>{h}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
               <p className="text-sm text-gray-400 mt-6 pt-4 border-t border-white/10 w-full font-mono">{edu.dates}</p>
             </div>

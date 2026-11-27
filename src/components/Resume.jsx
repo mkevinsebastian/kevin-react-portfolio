@@ -21,9 +21,21 @@ function Resume() {
               <p className="text-sm font-medium text-brand-cyan bg-brand-cyan/10 px-3 py-1 rounded-full mt-2 md:mt-0 w-fit">{job.dates}</p>
             </div>
             <p className="text-xl font-medium text-gray-300 mb-4">{job.role}</p>
-            <p className="text-gray-400 leading-relaxed font-light">{job.description}</p>
+            {job.description && (
+              <p className="text-gray-400 leading-relaxed font-light mb-3">{job.description}</p>
+            )}
+            {job.highlights && job.highlights.length > 0 && (
+              <ul className="space-y-2 text-gray-300/90 leading-relaxed font-light text-sm md:text-base">
+                {job.highlights.map((item, i) => (
+                  <li key={i} className="flex items-start gap-2.5">
+                    <span className="text-brand-cyan mt-1.5 text-xs">●</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
             {job.techStack && (
-              <div className="flex flex-wrap gap-2 mt-4">
+              <div className="flex flex-wrap gap-2 mt-5 pt-4 border-t border-white/10">
                 {job.techStack.map((tech, i) => (
                   <span key={i} className="text-xs font-medium bg-white/10 text-white px-3 py-1 rounded-full border border-white/20 hover:bg-brand-cyan/20 hover:border-brand-cyan transition-colors">
                     {tech}

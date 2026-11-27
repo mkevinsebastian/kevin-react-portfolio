@@ -11,25 +11,19 @@ function About() {
         <div className="relative z-10">
           <h2 className="text-4xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-brand-yellow to-brand-purple inline-block">Hi!</h2>
           <p className="text-lg md:text-xl text-gray-300 mb-8 leading-relaxed font-light">
-            I'm a Master of Information Technology student at Bina Nusantara University with a strong passion for building scalable and
-            high-performing applications. My expertise spans full-stack development, encompassing practical knowledge of
-            database, front-end, and back-end technologies.
+            I am a versatile <span className="font-semibold text-white">Application Developer and Software Engineer</span> with a strong foundation in building secure, scalable enterprise solutions, currently advancing my postgraduate studies as a <span className="font-semibold text-white">Master of Information Technology</span> student at Bina Nusantara University (GPA 3.99/4.00).
           </p>
 
           <h2 className="text-4xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-brand-cyan to-blue-500 inline-block">About Me</h2>
           <div className="space-y-6 text-lg text-gray-300 leading-relaxed font-light">
             <p>
-              Currently, as an <span className="font-semibold text-white">Application Developer at PT InfraCom Technology</span>, I build end-to-end applications 
-              using the <span className="font-medium text-blue-300">Mendix</span> platform, craft responsive user interfaces with <span className="font-medium text-brand-cyan">ReactJS, NextJS, and VueJS</span>, and 
-              develop robust back-end services and APIs utilizing <span className="font-medium text-brand-yellow">FastAPI and Golang</span>. I also maintain internal developer workspace environments and leverage tools like <span className="font-medium text-green-400">n8n</span> to build automated AI chatbots.
+              Currently, at <span className="font-semibold text-white">PT Infracom Technology</span>, I drive end-to-end development using <span className="font-medium text-blue-300">Mendix</span> and <span className="font-medium text-brand-cyan">OutSystems</span>, craft modern web platforms with <span className="font-medium text-brand-cyan">ReactJS and NextJS</span>, and architect back-end microservices and data pipelines utilizing <span className="font-medium text-brand-yellow">FastAPI, Node.js/Bun, and Golang</span>. Furthermore, I architect critical internal business systems, deploy AI-driven infrastructure utilizing <span className="font-medium text-green-400">LangChain, n8n, Ollama, and vLLM</span>, and manage containerized CI/CD pipelines (<span className="font-medium text-white">GitLab, Jenkins, Docker</span>).
             </p>
             <p>
-              My foundational experience includes a valuable tenure as a <span className="font-semibold text-white">Global Custom Application Support Intern at PT Freeport Indonesia</span>. In this role, I debugged and optimized enterprise applications 
-              across multiple layers utilizing <span className="font-medium text-purple-400">.NET Core</span>, <span className="font-medium text-red-400">Microsoft SQL Server</span>, and <span className="font-medium text-blue-500">Microsoft Azure</span>. This experience 
-              significantly enhanced my capacity to resolve challenging system issues and ensure flawless application performance.
+              Previously, as a <span className="font-semibold text-white">Global Custom Application Support Intern at PT Freeport Indonesia</span>, I honed my analytical skills by debugging and resolving complex multi-layer application architectures utilizing <span className="font-medium text-purple-400">.NET Core</span>, <span className="font-medium text-red-400">Microsoft SQL Server</span>, and <span className="font-medium text-blue-500">Microsoft Azure</span>. Balancing practical industry experience with postgraduate research, I thrive on tackling technical challenges across the entire stack—from executing enterprise POCs and optimizing backend workflows to delivering intuitive front-end experiences.
             </p>
             <p>
-              To stay at the forefront of the industry, I continuously pursue professional development. I have earned numerous certifications, particularly in <span className="font-semibold text-white">Oracle Cloud Infrastructure (OCI)</span>—including Developer, Architect, and Generative AI Professional credentials. Additionally, I hold certifications as a <span className="font-medium text-blue-300">Mendix Intermediate Developer</span> and <span className="font-medium text-blue-500">IBM IT Scrum Master</span>, demonstrating my commitment to both technical excellence and agile project management.
+              To stay at the forefront of the industry, I have earned <span className="font-semibold text-white">30+ professional certifications</span> across <span className="font-semibold text-white">Amazon Web Services (AWS)</span> (Generative AI Developer Professional, Developer Associate, Cloud & AI Practitioner), <span className="font-semibold text-white">Oracle Cloud Infrastructure (OCI)</span> (Migration Architect, Agentic AI, Generative AI, Architect, Developer & DevOps Professional), <span className="font-medium text-green-400">n8n</span>, <span className="font-medium text-blue-300">Mendix</span>, <span className="font-medium text-brand-cyan">OutSystems</span>, <span className="font-medium text-white">OpenText</span>, <span className="font-medium text-white">Rubrik</span>, and <span className="font-medium text-blue-500">IBM IT Scrum Master</span>.
             </p>
           </div>
         </div>
